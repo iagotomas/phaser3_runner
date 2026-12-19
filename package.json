@@ -21,5 +21,31 @@
     "vite": "^7.1.0",
     "vite-plugin-static-copy": "^3.1.0",
     "vitest": "^3.2.4"
-  }
+  },
+{
+  "name": "susanasland",
+  "version": "1.0.0",
+  "description": "Susana's Land",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "author": "iago",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "phaser3spectorjs": "^0.0.8",
+    "vite": "^7.1.0",
+    "vite-plugin-static-copy": "^3.1.0",
+    "vitest": "^3.2.4"
+  },
+  "packageManager": "yarn@latest"
+}
 }
